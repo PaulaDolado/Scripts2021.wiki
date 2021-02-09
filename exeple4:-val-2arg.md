@@ -1,5 +1,5 @@
 #!/bin/bash
-#@isx49241975 ASIX M01-ISO
+#@paula ASIX M01-ISO
 #Febrer 2021
 #$ bash 04-validar-arguments.sh arg1 arg2
 #-------------------------------------
