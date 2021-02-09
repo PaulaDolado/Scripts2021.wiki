@@ -1,5 +1,5 @@
 #!/bin/bash
-#@edt ASIX M01-ISO
+#@paula ASIX M01-ISO
 #Febrer 2021
 #Exemple if: indica si es major d'edat
 #$ prog edat
